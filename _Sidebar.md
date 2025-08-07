@@ -1,6 +1,6 @@
 - [Home](/)
 - [Setup](Setup.md)
-- [Authentication](Authentication.md)
+- [Authentication](./Authentication)
   - [Discord](Discord-Auth-Setup.md)
   - [Keycloak](Keycloak-Auth-Setup.md)
 - [Full Configuration](Config.md)
