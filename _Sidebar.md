@@ -1,4 +1,4 @@
-- [Home](/)
+- [Home](./Home)
 - [Setup](./Setup)
 - [Authentication](./Authentication)
   - [Discord](./Discord-Auth-Setup)
