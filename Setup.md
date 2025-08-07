@@ -71,4 +71,6 @@ Once you have done all the above, you can start the API
 docker compose up -d
 ```
 
+Now you can access it at whatever url you set up, or localhost:3000 if you're just running it locally. 
 
+You can see the full schema available at `/api/swagger`. 
