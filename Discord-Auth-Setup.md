@@ -1,0 +1,1 @@
+# Step 1: Generate a Discord Application
