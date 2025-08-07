@@ -36,6 +36,9 @@ Below is every environment variable you can configure, along with their provided
 | OIDC_USERNAME_ATTRIBUTE | Attribute to use for the username.                                                                                    | `preferred_username`          |
 | OIDC_ROLE_CLAIM         | Claim name to get roles to define levels of user auth                                                                 | `groups`                      |
 |                         |                                                                                                                       |                               |
+| EVAL_ENABLED            | Enables the `evaluate` endpoint allowing arbitrary javascript execution in the foundry browser sandbox.               | `true`                        |
+| EVAL_ADMIN_ONLY         | Restricts the evaluate endpoint to API admins only                                                                    | `false`                       |
+|                         |                                                                                                                       |                               |
 |                         | **NOTE: Redis is currently non-functional and will be added some time in the future**                                 |                               |
 | REDIS_ENABLED           | Enable Redis support for session storage and caching                                                                  | `false`                       |
 | REDIS_HOST              | Redis server hostname or IP address                                                                                   | `localhost`                   |
