@@ -17,7 +17,7 @@ Currently, we support Discord and generic OIDC as authentication providers.
 
 ## Auth Provider Setup Guides
 
-See [Authentication](Authentication.md) for more info on setting up a specific auth provider.  
+See [Authentication](./Authentication) for more info on setting up a specific auth provider.  
 
 Discord is the easiest and recommended.
 

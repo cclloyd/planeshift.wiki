@@ -1,6 +1,6 @@
 # Auth Provider Setup Guides
 
 
-- [Discord](./Discord-Auth-Setup.md)
-- [Keycloak](./Keycloak-Auth-Setup.md)
+- [Discord](./Discord-Auth-Setup)
+- [Keycloak](./Keycloak-Auth-Setup)
 
